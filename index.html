@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Room - Discover innovative ways to decorate your home with our premium furniture collection.">
+  <title>Room Homepage</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Dark overlay behind mobile nav -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <header id="header">
+    <nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu">
+        <img src="./images/icon-hamburger.svg" alt="">
+      </button>
+      <button class="nav-close" id="navClose" aria-label="Close navigation menu">
+        <img src="./images/icon-close.svg" alt="">
+      </button>
+      <a href="#" class="logo" aria-label="Room - Home">
+        <img src="./images/logo.svg" alt="Room">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#">home</a></li>
+        <li><a href="#">shop</a></li>
+        <li><a href="#">about</a></li>
+        <li><a href="#">contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section with Slider -->
+    <section class="hero" aria-label="Featured furniture">
+      <div class="hero-slider">
+        <picture class="hero-slide active" data-slide="0">
+          <source media="(min-width: 768px)" srcset="./images/desktop-image-hero-1.jpg">
+          <img src="./images/mobile-image-hero-1.jpg" alt="Modern white chairs and table with bonsai tree">
+        </picture>
+        <picture class="hero-slide" data-slide="1">
+          <source media="(min-width: 768px)" srcset="./images/desktop-image-hero-2.jpg">
+          <img src="./images/mobile-image-hero-2.jpg" alt="Colorful yellow and white modern chairs">
+        </picture>
+        <picture class="hero-slide" data-slide="2">
+          <source media="(min-width: 768px)" srcset="./images/desktop-image-hero-3.jpg">
+          <img src="./images/mobile-image-hero-3.jpg" alt="Dark folding chair close-up">
+        </picture>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-text-wrapper">
+          <article class="hero-text active" data-slide="0">
+            <h1>Discover innovative ways to decorate</h1>
+            <p>We provide unmatched quality, comfort, and style for property owners across the country. Our experts combine form and function in bringing your vision to life. Create a room in your own style with our collection and make your property a reflection of you and what you love.</p>
+            <a href="#" class="shop-link">Shop Now <img src="./images/icon-arrow.svg" alt=""></a>
+          </article>
+          <article class="hero-text" data-slide="1">
+            <h1>We are available all across the globe</h1>
+            <p>With stores all over the world, it's easy for you to find furniture for your home or place of business. Locally, we're in most major cities throughout the country. Find the branch nearest you using our store locator. Any questions? Don't hesitate to contact us today.</p>
+            <a href="#" class="shop-link">Shop Now <img src="./images/icon-arrow.svg" alt=""></a>
+          </article>
+          <article class="hero-text" data-slide="2">
+            <h1>Manufactured with the best materials</h1>
+            <p>Our modern furniture store provide a high level of quality. Our company has invested in advanced technology to ensure that every product is made as perfect and as consistent as possible. With three decades of experience in this industry, we understand what customers want for their home and office.</p>
+            <a href="#" class="shop-link">Shop Now <img src="./images/icon-arrow.svg" alt=""></a>
+          </article>
+        </div>
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn" id="prevBtn" aria-label="Previous slide">
+          <img src="./images/icon-angle-left.svg" alt="">
+        </button>
+        <button class="slider-btn" id="nextBtn" aria-label="Next slide">
+          <img src="./images/icon-angle-right.svg" alt="">
+        </button>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" aria-label="About our furniture">
+      <div class="about-image about-image--dark">
+        <img src="./images/image-about-dark.jpg" alt="Dark modern furniture in a dimly lit room">
+      </div>
+      <div class="about-content">
+        <h2>About our furniture</h2>
+        <p>Our multifunctional collection blends design and function to suit your individual taste. Make each room unique, or pick a cohesive theme that best express your interests and what inspires you. Find the furniture pieces you need, from traditional to contemporary styles or anything in between. Product specialists are available to help you create your dream space.</p>
+      </div>
+      <div class="about-image about-image--light">
+        <img src="./images/image-about-light.jpg" alt="Simple white chair against light background">
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
